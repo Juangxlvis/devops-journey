@@ -1,0 +1,7 @@
+*_BASE_*.md
+*_LOCAL_*.md
+*_REMOTE_*.md
+*_BACKUP_*.md
+*.orig
+.env
+__pycache__/
