@@ -1,2 +1,2 @@
-
-"Hi my name is Juan Galvis, and im developer"
+Tell me!
+"Hi my name is Juan Galvis, and im developer and runner"
